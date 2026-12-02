@@ -1,0 +1,11 @@
+study:
+  year: 2025
+  months: [1, 6]
+
+sources:
+  ontime:
+    url_template: "https://transtats.bts.gov/PREZIP/On_Time_Reporting_Carrier_On_Time_Performance_1987_present_{year}_{month}.zip"
+  fares: 
+    url: "https://data.bts.gov/api/views/gjp5-nh2u/rows.csv?accessType=DOWNLOAD"
+  weather: 
+    url_template: "https://noaa-global-hourly-pds.s3.amazonaws.com/{year}/{station_id}.csv"
