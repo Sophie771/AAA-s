@@ -2,9 +2,12 @@ from pathlib import Path
 import yaml
 import hashlib
 import requests
+import zipfile 
+import pandas as pd
 
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT/ 'data' / 'raw'
+INTERIM = ROOT / 'data' / 'interim'
 CHECKSUMS = RAW / 'checksums.sha256'
 def load_config(): 
     with open(ROOT / 'config.yaml') as f:
@@ -61,7 +64,19 @@ def fetch_verified(url, dest):
     else: 
         print(f'verified {name}')
 
+def ontime_files(config):
+    year = config['study']['year']
+    return [RAW / 'ontime' / f'ontime_{year}_{m:02d}.zip' for m in config['study']['months']]
+
+def read_ontime(path, columns):
+    with zipfile.ZipFile(path) as z:
+        csv_name = [n for n in z.namelist() if n.endswith('.csv')][0]
+        with z.open(csv_name) as f:
+            return pd.read_csv(f, usecols = columns, low_memory=False)
+
+
 if __name__ == '__main__': 
     print(ROOT)
     print(load_config()['study'])
     print(sha256(ROOT / 'README.md'))
+
