@@ -8,6 +8,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT/ 'data' / 'raw'
 INTERIM = ROOT / 'data' / 'interim'
+REPORTS = ROOT / 'reports'
 CHECKSUMS = RAW / 'checksums.sha256'
 def load_config(): 
     with open(ROOT / 'config.yaml') as f:
