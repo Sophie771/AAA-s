@@ -1,0 +1,21 @@
+{
+    "@context": {
+        "dcat": "http://www.w3.org/ns/dcat#",
+        "dct": "http://purl.org/dc/terms/",
+        "vcard": "http://www.w3.org/2006/vcard/ns#"
+    },
+
+    "@type": "dcat:Dataset",
+    "dct:title": "Weather, Air Fares, and U.S. Airline Reliability from January and June 2025",
+    "dct:description": "Integration of BTS on-time flight data, NOAA hourly weather at the departure airport, and BTS average air fares by airline, for January and June 2025. A reproducable Python workflow downloads, checks, cleans, and merges the three datasets, assesses data quality, and analyzes how whether relates to delays and weather higher priced airlines are more reliable.",
+    "dct:identifier": "https://github.com/Sophie771/AAA-s",
+    "dcat:keyword": ["flight delays", "flight cancellations", "airline reliability", "weather", "air fares"],
+    "dct:license": "https://opensource.org/licenses/MIT",
+    "dct:temporal": "2025-01-01/2025-06-30",
+    "dct:creator": ["Amy", "Anna", "Arianna", "Sophie"],
+    "dcat:contactPoint": {
+        "@type": "vcard:Kind",
+        "vcard:fn": "Sophie",
+        "vcard:hasEmail": "mailto:seg10@illinois.edu"
+    }
+}
