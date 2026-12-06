@@ -1,0 +1,3 @@
+# Raw data must stay idetical on every computer, so the SHA-256 checks pass.
+
+data/raw/** -text
