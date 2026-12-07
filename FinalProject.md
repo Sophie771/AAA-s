@@ -122,6 +122,29 @@ The next challenge was with lining up the times. Flight times are clock times in
 
 ## Reproducing 
 
+The following steps describe how to rebuild the results of this project and was tested on Windows using Python 3.13 (Python 3.11 or newer is required):
 
+1. All raw data is in the repository
+  ```
+   git clone https://github.com/Sophie771/AAA-s.git
+   cd AAA-s
+   git checkout final-project
+  ```
+2. Install all the packages required (listed in [`requirements.txt`](requirements.txt))
+  ```
+    python -m venv .venv
+   .venv\Scripts\Activate.ps1
+   pip install -r requirements.txt
+  ```
+- On Mac/Linux, activate with `source .venv/bin/activate` instead. On Windows, if the activation      fails, first run `Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass`
+  
+3. Run the whole workflow (use [`run_all.py`](run_all.py))
+    ```
+     python run_all.py
+    ```
+  - The workflow runs in 15 scripts in [`scripts/`](scripts/) in the following order: download and      verify the raw data, asses data quality, clean each dataset, merge the datasets, profile and        re-check quality, analyze, and make the figure
 
+4. Check the results
+
+  - The results are in [`results/`](results/), the quality reports and cleaning logs are in             [`reports/`](reports/), and the cleaned and merged tables are in `data/interim/` and                `data/processed/`
 
