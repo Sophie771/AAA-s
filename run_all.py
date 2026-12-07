@@ -16,6 +16,7 @@ STEPS = [
     'clean_weather.py',      #clean weather
     'clean_fares.py',        #clean fares
     'integrate.py',          #merge the datasets
+    'profile_ontime.py',    #profile the flight data
     'assess_quality_integrated.py', #data quality check after merging
     'analyze.py',            #answering the questions
     'make_figures.py',       #make the figure

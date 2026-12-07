@@ -50,7 +50,7 @@ def main():
     note('Recompute dep_del15 where it disagreed with dep_delay_min', wrong.sum())
 
     bad = ~flown & flights['dep_delay_min'].notna()
-    flights.loc[~flown, ['dep_delay_min', 'dep_del15', 'arr_delay_min', 'arr_del15']] = np.nan
+    flights.loc[~flown, ['dep_time', 'dep_delay_min', 'dep_del15', 'arr_delay_min', 'arr_del15']] = np.nan
     note('Blank delay values on cancelled flights', bad.sum())
 
     flights['dep_delay_outlier'] = (flights['dep_delay_min'] > 1440) | (flights['dep_delay_min'] < -60)
