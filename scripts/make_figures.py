@@ -12,6 +12,7 @@ def main():
     matched = int(df['has_weather'].sum())
     match_pct = matched / total * 100
 
+    # Keep only weather-matched rows
     wx = df[df['has_weather']].copy()
     wx['precip_bin'] = pd.cut(
         wx['precip_mm'],
@@ -19,7 +20,7 @@ def main():
         labels=['None (≤0)', 'Light (0–0.5 mm)', 'Moderate (0.5–2 mm)',
                 'Heavy (2–5 mm)', 'Very heavy (>5 mm)'],
     )
-
+    #Summaries per precipitation bin
     flown = wx[wx['cancelled'] == 0]
     summary = pd.DataFrame({
         'n_flights': wx.groupby('precip_bin', observed=True).size(),
@@ -27,7 +28,8 @@ def main():
         'cancel_rate': wx.groupby('precip_bin', observed=True)['cancelled'].mean(),
     }).reset_index()
     print(summary.to_string(index=False)) 
-
+    
+    # Plot
     fig, ax = plt.subplots(figsize=(10, 5))
     x = np.arange(len(summary))
     ax.bar(x - 0.2, summary['delay_rate'], width=0.4,
