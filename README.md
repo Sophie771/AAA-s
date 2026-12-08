@@ -158,3 +158,29 @@ The following steps describe how to rebuild the results of this project and was 
 
   - The results are in [`results/`](results/), the quality reports and cleaning logs are in             [`reports/`](reports/), and the cleaned and merged tables are in `data/interim/` and                `data/processed/`
 
+## References
+### Data sets
+• Bureau of Transportation Statistics. (n.d.). AFF average air fare by carrier [Data set]. U.S. Department of Transportation. Retrieved December 2, 2026, from https://data.bts.gov/Aviation/AFF-Average-Air-Fare-by-Carrier/gjp5-nh2u/about_data
+• Bureau of Transportation Statistics. (n.d.). Airline origin and destination survey (DB1B) [Data set]. U.S. Department of Transportation. Retrieved December 7, 2026, from https://transtats.bts.gov/DatabaseInfo.asp?QO_VQ=EFI
+• Bureau of Transportation Statistics. (2025). Reporting carrier on-time performance (1987-present): January and June 2025 [Data set]. U.S. Department of Transportation. Retrieved December 2, 2026, from https://transtats.bts.gov/DatabaseInfo.asp?QO_VQ=EFD
+• Megginson, D., & OurAirports contributors. (n.d.). OurAirports: Airports [Data set]. Retrieved December 2, 2026, from https://github.com/davidmegginson/ourairports-data
+• NOAA National Centers for Environmental Information. (n.d.). Global Historical Climatology Network-hourly (GHCNh), Version 1 [Data set]. Retrieved December 7, 2026, from https://www.ncei.noaa.gov/products/global-historical-climatology-network-hourly
+• NOAA National Centers for Environmental Information. (2025). Integrated Surface Dataset (Global) (Version superseded): Global hourly, January and June 2025 [Data set]. Retrieved December 2, 2026, from https://noaa-global-hourly-pds.s3.amazonaws.com/index.html
+• NOAA National Centers for Environmental Information. (n.d.). Integrated Surface Database station history [Data set]. Retrieved December 2, 2026, from https://www.ncei.noaa.gov/pub/data/noaa/isd-history.csv
+### Standards
+• World Wide Web Consortium. (2024, August 22). Data Catalog Vocabulary (DCAT) - Version 3 (W3C Recommendation). https://www.w3.org/TR/vocab-dcat-3/
+### Software
+• Apache Arrow Developers. (n.d.). PyArrow (Version 26.0.1) [Computer software]. https://arrow.apache.org/docs/python/
+• Astanin, S. (n.d.). tabulate (Version 0.10.0) [Computer software]. https://github.com/astanin/python-tabulate
+• Google. (n.d.). Google Colaboratory [Computer software]. https://colab.research.google.com
+• Matplotlib Development Team. (n.d.). Matplotlib (Version 3.10.6) [Computer software]. https://matplotlib.org
+• Michelfeit, J. (n.d.). timezonefinder (Version 9.2.0) [Computer software]. https://github.com/jannikmi/timezonefinder
+• NumPy Developers. (n.d.). NumPy (Version 2.3.3) [Computer software]. https://numpy.org
+• OpenRefine. (n.d.). OpenRefine [Computer software]. https://openrefine.org
+• Python Software Foundation. (2024). Python (Version 3.13) [Computer software]. https://www.python.org
+• PyYAML Developers. (n.d.). PyYAML (Version 6.0.4) [Computer software]. https://pyyaml.org
+• Reitz, K., & Requests contributors. (n.d.). Requests (Version 2.34.2) [Computer software]. https://requests.readthedocs.io
+• The pandas development team. (n.d.). pandas (Version 2.3.3) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.3509134
+### Laws and regulations
+• Copyright Act of 1976, 17 U.S.C. § 105.
+• Reporting of on-time performance, 14 C.F.R. pt. 234. https://www.ecfr.gov/current/title-14/chapter-II/subchapter-A/part-234
